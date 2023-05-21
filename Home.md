@@ -1,5 +1,7 @@
 
-# Generic acpi fan device "skeleton" driver.
+# Generic Acpi Fan Device (skeleton) Driver
+
+Generic acpi fan device (skeleton) driver:
 This is a work in progress!
 What it currently does:
 - driver attaches to the fan
